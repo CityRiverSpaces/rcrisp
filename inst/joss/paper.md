@@ -60,7 +60,7 @@ including land use, accessibility, and ecosystem services assessments.
 Urban rivers and the urban areas surrounding them, hereinafter referred
 to as urban river spaces (URS), have come to the forefront of
 sustainable urban transformations worldwide. This trend is not only due
-to ponding water-related disturbances such as floods or water scarcity,
+to pounding water-related disturbances such as floods or water scarcity,
 but also because the vital role of rivers in supporting social and
 ecological processes is increasingly acknowledged. As researchers and
 practitioners of the urban environment engage into understanding or
