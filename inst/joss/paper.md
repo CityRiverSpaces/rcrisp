@@ -71,7 +71,7 @@ the global extent of the phenomenon, they lack established frames of
 comparison that may reveal local specificities and cross-case
 similarities. An essential part of the challenge is how urban areas
 surrounding rivers are delineated---that is, how their boundaries are
-drawn for analytical or intervention purposes---, as the resulting
+drawn for analytical or intervention purposes---as the resulting
 spatial units can considerably impact decisions made for urban
 riverspace transformations. More often than not, URS boundaries are
 determined without a systematic and reproducible delineation method,
@@ -95,8 +95,8 @@ by data- or workflow-related difficulties.
 
 # State of the field
 
-Most current software which may be usable for URS delineation purposes
-either rely on GUI-based GIS software that involve several manual steps
+Most current software packages that may be usable for URS delineation purposes
+either rely on GUI-based GIS software that involves several manual steps
 that hinder scalability and reproducibility, or they are too generic for
 specialized applications such as URS delineation and analysis. Urban
 morphometrics, a growing sub-field of urban morphology, focuses mostly
@@ -105,7 +105,7 @@ on the analysis of street networks, such as the Python package *OSMnx*
 elements of built form, such as the Python toolkit *momepy*
 [@fleischmann2019; @fleischmann2022]. These tools are not fit for
 specialised applications in URSs as they exclusively focus on generic
-elements of urban form and as such do not integrate green spaces and
+elements of urban form and, as such, they do not integrate green spaces and
 river spaces. On the other hand, river space delineation methods and
 software, like the one developed by the *Vermont Agency of Natural
 Resources* [-@vermontagencyofnaturalresources2007] and the ATRIC tool
@@ -128,7 +128,7 @@ geospatial data---OpenStreetMap [@openstre2025] and Global DEM
 `rcrisp` is structured into four core delineation modules (Figure 1),
 namely `valley`, `corridor`, `segments`, and `riverspace` for the four
 delineation steps, as well as an all-encompassing `delineate` module
-which runs the entire delineation workflow. The output is an object of
+that runs the entire delineation workflow. The output is an object of
 class `delineation`. The delineation process is implemented using the
 following algorithms:
 
@@ -139,7 +139,7 @@ following algorithms:
 
 2.  The `corridor` module uses a shortest path algorithm to determine
     the corridor edges on the street network obtained from
-    OpenStreetMap. For both sides of the river, the shortest paths which
+    OpenStreetMap. For both sides of the river, the shortest paths that
     are closest to the valley boundaries are chosen for the corridor
     edge.
 
